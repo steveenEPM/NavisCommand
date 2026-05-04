@@ -1,0 +1,37 @@
+.bar_right {
+    box-shadow: 0px 0px 2px #415058;
+    height: 99vh;
+    position: fixed;
+    background-color: #FCFDFC;
+    z-index: 4;
+    width: 20vw;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+}
+
+.bar_right .container {
+    padding: 6px 12px;
+}
+
+
+.bar_right .item_nav {
+    background-color: #FCFDFC;
+}
+
+.bar_right .item_nav.active {
+    background-color: #109379;
+}
+
+.bar_right .item_nav.active span {
+    color: #FFFFFF;
+}
+
+.bar_right .item_nav:hover:not(.item_nav.active) {
+    background-color: #EEF6F5;
+}
+.bar_right .item_nav:hover:not(.item_nav.active) span {
+    color:#109379
+}
+

@@ -1,0 +1,30 @@
+.operations.containers {
+    padding: 30px 20px;
+    margin-bottom: 20px;
+}
+
+
+.operations.container {
+    padding: 12px 12px;
+}
+
+.operations #container1,
+.operations #container2 {
+    display: inline-flex;
+    width: 98%;
+    gap: 20px;
+}
+
+.operations #container1 .ctnrs , .operations #container2 .ctnrs {
+    flex: 1;
+    padding: 20px 18px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 2px gray;
+    height: 300px;
+    overflow: hidden;
+}
+
+
+.operations #container2 .ctnrs {
+    height: 450px;
+}

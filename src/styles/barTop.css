@@ -1,0 +1,71 @@
+.barTop {
+    position: fixed;
+    display: inline-flex;
+    justify-content: space-between;
+    margin-left: 20vw;
+    width: 77vw;
+    padding: 8px 16px;
+    z-index: 4;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 2px gray;
+}
+
+.barTop .container {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.barTop .search_container {
+    display: inline-flex;
+    height: 30px;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 8px;
+    gap: 6px;
+    padding-left: 10px;
+    background-color: rgba(0, 0, 0, 0.05);
+
+}
+
+
+
+.barTop .search_container input {
+    border: none;
+    outline: none;
+    /* Quita el borde azul al hacer clic */
+    width: 100%;
+    padding: 8px 0px;
+    font-size: 16px;
+    background-color: transparent;
+}
+
+
+/* Para que el borde cambie en el contenedor cuando el input está activo */
+.barTop .search_container.active {
+    box-shadow: 0px 0px 3px #2EB89C;
+}
+
+.barTop .container_notification {
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    transition-duration: 500ms;
+}
+
+.barTop .container_notification:hover {
+    background-color: #E0F5F1;
+}
+
+.barTop .container_notification .push {
+    width: 10px;
+    height: 10px;
+    border-radius: 30px;
+    background-color: #2EB89C;
+    position: absolute;
+    transform: translateY(-10px);
+    margin-left: 14px;
+}

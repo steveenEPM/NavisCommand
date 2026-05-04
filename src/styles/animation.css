@@ -1,0 +1,51 @@
+/* Definición de la animación */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Clase para aplicar la animación */
+.fadeInup {
+  /* 0.8s: duración, ease-out: suavizado, forwards: mantiene el estado final */
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(-20px); /* Empieza desplazado a la izquierda */
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0); /* Termina en su posición original */
+  }
+}
+
+.fadeInright {
+  opacity: 0; /* Asegura que esté oculto al inicio */
+  animation: fadeInRight 0.8s ease-out forwards;
+}
+
+
+/* Estado inicial: invisible y un poco más abajo */
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(30px); /* Valor fijo más seguro para listas */
+  visibility: hidden;
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* Estado visible: cuando se añade la clase 'is-visible' */
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+}

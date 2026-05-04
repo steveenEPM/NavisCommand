@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Sedan+SC&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* 🔤 Base */
+* {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13px;
+  color: #141B1F;
+  font-weight: 400;
+  margin:0px;
+  padding: 0px;
+}
+
+body {
+  background-color: #FCFDFC;
+}
+
+/* 🧠 Títulos principales */
+h1 {
+  font-family: 'Sedan SC', serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Subtítulos funcionales */
+h3 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Texto normal */
+
+/* Inputs */
+input {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #D1D5DB;
+  margin-top: 4px;
+}
+
+/* 🔘 Botones */
+button {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+a,button {
+  cursor: pointer;
+}
+
+
+
+.cards {
+  background-color: #FFFFFF;
+}
+
+.mutedFored{
+  color: #67777E;
+}

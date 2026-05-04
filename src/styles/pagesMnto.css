@@ -1,0 +1,76 @@
+.maintenance.containers {
+    padding: 30px 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.maintenance #container1 {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+
+.maintenance #container1 .ctnrs,
+.maintenance #container2 .ctnrs {
+    width: 40%;
+    padding: 16px 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0px 0px 2px grey;
+}
+
+
+.maintenance #container1 .ctnr2 .barPrg {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #CFE9E4;
+}
+
+/* Contenedor #2*/
+.maintenance #container2 {
+    display: inline-flex;
+    gap: 40px;
+    flex: 1 1;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.maintenance #container2 .btn_status {
+    display: inline-flex;
+    background-color: transparent;
+    padding: 6px 12px;
+    border-radius: 160px;
+}
+
+.maintenance #container2 .btn_status.active {
+    background-color: white;
+    transition-duration: 500ms;
+}
+
+.maintenance #container2 .btn_status span {
+    color: #67777E;
+
+}
+
+.maintenance #container2 .btn_status.active span {
+    color: #141B1F;
+}
+
+
+.maintenance #container2 .ctnrs {
+    height: 400px;
+    overflow: hidden;
+}
+
+
+.maintenance #container2 .ctnr1 {
+    width: 50%;
+}
+
+.maintenance #container2 .ctnr2 {
+    width: 30%;
+}
